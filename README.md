@@ -44,6 +44,24 @@ The Arduino Nano acts as the central processing unit of the system and coordinat
 6. Night-Time Silent Mode: The hourly buzzer notification is automatically suppressed from 9:00 PM until 5:00 AM. Normal hourly notifications resume at 5:00 AM.
 
 
+🔩 HARDWARE DESIGN AND ZERO-PCB IMPLEMENTATION
+
+The complete electronic circuit was designed and assembled manually on a Zero PCB (Perfboard).
+
+The components and modules were carefully interconnected to create a compact and functional hardware setup.
+
+Implementation Details
+
+- Manual circuit assembly and component interconnections on Zero PCB.
+- Integration of Arduino Nano, DS3231 RTC, and SHT31 sensor.
+- Connections for dual 8×32 LED matrix displays.
+- Integration of the active buzzer notification circuit.
+- Organized power distribution and common ground connections.
+- Hardware testing and troubleshooting to ensure reliable operation.
+
+This approach provided practical experience in circuit assembly, hardware integration, soldering, and embedded electronics prototyping.
+
+
 💡 AUTOMATIC TIME-BASED BRIGHTNESS CONTROL
 
 The clock features an automatic brightness control system that adjusts the intensity of the LED matrix displays according to different times of the day.
