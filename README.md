@@ -17,7 +17,7 @@ The system also provides hourly audible notifications with an automatic night-ti
 - 📅 Accurate Real-Time Clock: Uses the DS3231 RTC module to maintain accurate time and date.
 - 🌡️ Temperature Monitoring: Measures ambient temperature using the SHT31 sensor.
 - 💧 Humidity Monitoring: Measures relative humidity to monitor surrounding environmental conditions.
-- 💡 Automatic Brightness Control: Adjusts LED matrix brightness according to ambient light conditions for better visibility.
+- 💡 Automatic Brightness Control: Adjusts LED matrix brightness according to TIME for better visibility.
 - 🔔 Hourly Buzzer Notification: Generates an audible beep at the beginning of every hour.
 - 🌙 Night-Time Silent Mode: Automatically disables hourly buzzer notifications between 9:00 PM and 5:00 AM, ensuring a quiet environment during night hours.
 - ⚡ Arduino Nano-Based Controller: Handles sensor readings, timekeeping, display updates, brightness control, and buzzer operation.
